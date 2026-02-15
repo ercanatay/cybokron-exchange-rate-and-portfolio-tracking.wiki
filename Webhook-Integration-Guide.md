@@ -98,7 +98,7 @@ Or configure per-alert via the `channel_config` JSON field:
 3. Set in config:
 
 ```php
-define('RATE_UPDATE_WEBHOOK_URL', 'https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX');
+define('RATE_UPDATE_WEBHOOK_URL', 'https://hooks.slack.com/services/<workspace>/<channel>/<webhook-id>');
 ```
 
 Slack will display the JSON payload. For formatted messages, use a middleware that transforms the payload into Slack's Block Kit format.
